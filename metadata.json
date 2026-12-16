@@ -1,0 +1,6 @@
+{
+  "name": "TriageAI · Priorizador Clínico de Derivaciones",
+  "description": "Plataforma clínica de priorización y clasificación auditable de derivaciones médicas de atención primaria con anonimización PII local, seguridad anti-subtriaje, respaldo determinista y evaluación comparativa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
