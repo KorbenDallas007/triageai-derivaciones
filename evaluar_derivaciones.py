@@ -11,10 +11,9 @@ import os
 import re
 from pathlib import Path
 
-DATA_DIR = Path("data")
+DATA_DIR = Path("data") if Path("data/derivaciones.csv").exists() else Path(".")
 INPUT_DERIVACIONES = DATA_DIR / "derivaciones.csv"
 INPUT_ETIQUETAS = DATA_DIR / "etiquetas.csv"
-OUTPUT_CSV = Path("salida.csv")
 
 # Reglas clínicas deterministas (Respaldo R6 y guardrails de seguridad)
 REGLAS_ESPECIALIDAD = [
