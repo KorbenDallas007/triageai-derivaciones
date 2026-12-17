@@ -1,6 +1,6 @@
 # TriageAI · Priorizador Clínico de Derivaciones
 
-Solución para el **Problema 6: Derivaciones** (Atención Primaria de Salud), compuesta por:
+Solución para el Desafpio Atención Primaria de Salud, compuesta por:
 1. **Aplicación web (`TriageAI · Priorizador Clínico de Derivaciones`)**: flujo guiado en 4 pasos (`Cargar → Clasificar → Revisar → Exportar y Validar`), pantalla de ingreso con estética Azul Clínico (`Clinical Slate & Ice Blue`) y control de roles (`tester` y `admin`), anonimización local de datos personales (PII) y exportación de `salida.csv`.
 2. **Script reproducible (`evaluar_derivaciones.py`)**: procesamiento local sin dependencias externas ni servicios pagados, generación de `salida.csv` y evaluación frente a `etiquetas.csv`.
 
