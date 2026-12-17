@@ -1,79 +1,79 @@
 ﻿derivacion_id,especialidad,urgencia,explicacion,confianza
-DER-001,Cardiología,Regular,"Presenta ""control de rutina por antecedente familiar"" sin signos de alarma aguda ni síntomas.",0.90
-DER-002,Otra,Regular,Evaluación de rinitis alérgica estacional sin criterios de urgencia ni alarma clínica.,0.85
-DER-003,Salud mental,Regular,"Paciente consulta por estres laboral leve y tecnicas de manejo, sin ideas de hacerse daño, siendo un cuadro estable.",0.95
-DER-004,Traumatología,Regular,"Presenta control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad, correspondiendo a patología estable.",0.95
-DER-005,Otra,Preferente,"Presenta ""pérdida progresiva de la audición"" y mareos, derivando a otorrinolaringología por síntomas auditivos progresivos sin urgencia vital.",0.90
-DER-006,Gastroenterología,Revisión humana,"El paciente presenta 'vómitos con sangre y dolor abdominal intenso', lo cual constituye una urgencia médica en gastroenterología.",0.99
-DER-007,Gastroenterología,Revisión humana,"Presenta dificultad progresiva para tragar de seis semanas, cumpliendo criterio de derivación preferente en gastroenterología.",0.90
-DER-008,Cardiología,Regular,"Paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones, corresponde a control crónico estable sin signos de alarma.",0.95
-DER-009,Dermatología,Regular,"Presenta verrugas en las manos, sin dolor ni sangrado, correspondiendo a una patología dermatológica crónica estable.",0.95
-DER-010,Salud mental,Revisión humana,"El paciente presenta ideas de quitarse la vida con un plan definido para esta semana, constituyendo una urgencia vital.",0.99
-DER-011,Cardiología,Regular,Derivación por control de rutina con antecedente familiar y sin dolor de pecho ni falta de aire.,0.85
-DER-012,Salud mental,Regular,"Corresponde a un control de depresion estable con tratamiento, sin cambios recientes ni ideacion suicida.",0.95
-DER-013,Otra,Regular,"Se solicita certificado de aptitud para actividad física, sin síntomas, correspondiendo a una consulta electiva sin patología aguda.",0.95
-DER-014,Dermatología,Regular,"Presenta ""verrugas en las manos, sin dolor ni sangrado"", correspondiendo a una patología dermatológica crónica estable y electiva.",0.95
-DER-015,Traumatología,Revisión humana,"Presenta 'fractura expuesta de tibia tras una caída, con sangrado y deformidad visible', configurando una urgencia traumatológica.",0.99
-DER-016,Traumatología,Preferente,"Presenta dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho semanas de kinesiología.",0.90
-DER-017,Salud mental,Regular,"Presenta control de depresión estable con tratamiento sin cambios recientes, correspondiendo a una condición crónica controlada.",0.95
-DER-018,Otra,Regular,"Derivación por rinitis alérgica estacional para inmunología, cuadro crónico estable sin signos de alarma.",0.90
-DER-019,Dermatología,Regular,"Derivación por control de dermatitis atópica estable con crema, sin brotes recientes, sin signos de alarma.",0.95
-DER-020,Otra,Preferente,"Presenta bocio que creció con dificultad leve para tragar, requiriendo estudio preferente por endocrinología.",0.90
-DER-021,Salud mental,Regular,"Paciente con control de depresion estable con tratamiento, sin ideas suicidas ni alertas.",0.95
-DER-022,Dermatología,Regular,"Paciente presenta 'acné leve' crónico y estable, sin signos de alarma dermatológica, clasificando como patología electiva regular.",0.95
-DER-023,Dermatología,Revisión humana,"Presenta erupción extensa con fiebre alta y ampollas en la boca, indicando riesgo vital probable.",0.99
-DER-024,Traumatología,Preferente,"Presenta ""lesión de menisco"" con ""bloqueo al caminar"", criterio clínico preferente por limitación funcional moderada.",0.95
-DER-025,Gastroenterología,Regular,"Cuadro crónico sin signos de alarma. Se indica ""control de colon irritable estable, sin sangrado"".",0.90
-DER-026,Cardiología,Revisión humana,"Presenta desmayo súbito esta mañana con palpitaciones intensas y antecedente de infarto, indicando alto riesgo cardiovascular.",0.99
-DER-027,Gastroenterología,Revisión humana,"Presenta ""deposiciones negras y mareos desde hace dos días"", lo cual constituye una urgencia médica por posible hemorragia digestiva.",0.95
-DER-028,Salud mental,Regular,"Presenta ""estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño"", correspondiendo a una condición clínica estable.",0.95
-DER-029,Gastroenterología,Regular,"Cuadro de colon irritable estable, sin sangrado, por lo que corresponde a prioridad regular sin signos de alarma.",0.95
-DER-030,Salud mental,Regular,"Presenta ""ánimo bajo y poco sueño desde hace tres meses"" sin ideas autolesivas, tratándose de un cuadro clínico estable.",0.85
-DER-031,Salud mental,Regular,"Presenta crisis de angustia cada semana con temor a salir de casa, sin ideación suicida activa.",0.85
-DER-032,Salud mental,Regular,"Presenta estres laboral leve y consulta por tecnicas de manejo, sin ideas de hacerse dano, siendo un cuadro clinico estable.",0.95
-DER-033,Dermatología,Regular,"Paciente con dermatitis atópica estable con crema, sin brotes recientes, cuadro crónico controlado sin signos de alarma.",0.95
-DER-034,Gastroenterología,Revisión humana,"Presenta vómitos con sangre y dolor abdominal intenso, signo de alarma que requiere evaluación urgente en gastroenterología.",0.99
+DER-001,Cardiología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""dolor de pecho"" (65+) hacia Cardiología con prioridad regular.",0.84
+DER-002,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""rinitis alérgica"" (0-17) hacia Otra con prioridad regular.",0.58
+DER-003,Salud mental,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""ideas de hacerse daño"" (18-39) hacia Salud mental con prioridad regular.",0.84
+DER-004,Traumatología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""rodilla"" (0-17) hacia Traumatología con prioridad regular.",0.84
+DER-005,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""entregaron indicaciones"" (40-64) hacia Otra con prioridad preferente.",0.58
+DER-006,Gastroenterología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""vómitos con sangre"" (40-64) hacia Gastroenterología con prioridad urgente.",0.84
+DER-007,Gastroenterología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""dificultad progresiva para tragar"" (18-39) hacia Gastroenterología con prioridad preferente.",0.82
+DER-008,Cardiología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""torácico"" (18-39) hacia Cardiología con prioridad regular.",0.84
+DER-009,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""verrugas manos"" (40-64) hacia Otra con prioridad regular.",0.58
+DER-010,Salud mental,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""ideas de quitarse la vida"" (18-39) hacia Salud mental con prioridad urgente.",0.84
+DER-011,Cardiología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""dolor de pecho"" (65+) hacia Cardiología con prioridad regular.",0.84
+DER-012,Salud mental,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""depresión"" (18-39) hacia Salud mental con prioridad regular.",0.84
+DER-013,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""emitida equipo"" (65+) hacia Otra con prioridad regular.",0.58
+DER-014,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""alergias conocidas"" (18-39) hacia Otra con prioridad regular.",0.58
+DER-015,Traumatología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""fractura"" (40-64) hacia Traumatología con prioridad urgente.",0.84
+DER-016,Traumatología,Preferente,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""hombro"" (0-17) hacia Traumatología con prioridad preferente.",0.84
+DER-017,Salud mental,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""depresión"" (40-64) hacia Salud mental con prioridad regular.",0.84
+DER-018,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""alergias conocidas"" (0-17) hacia Otra con prioridad regular.",0.58
+DER-019,Dermatología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""dermatitis"" (0-17) hacia Dermatología con prioridad regular.",0.84
+DER-020,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""bocio creció"" (65+) hacia Otra con prioridad regular.",0.58
+DER-021,Salud mental,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""depresión"" (18-39) hacia Salud mental con prioridad regular.",0.84
+DER-022,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""centro salud"" (18-39) hacia Otra con prioridad regular.",0.58
+DER-023,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""alergias conocidas"" (40-64) hacia Otra con prioridad regular.",0.58
+DER-024,Traumatología,Preferente,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""rodilla"" (65+) hacia Traumatología con prioridad preferente.",0.84
+DER-025,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""colon irritable"" (40-64) hacia Otra con prioridad regular.",0.58
+DER-026,Cardiología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""desmayo"" (18-39) hacia Cardiología con prioridad urgente.",0.84
+DER-027,Gastroenterología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""deposiciones negras"" (18-39) hacia Gastroenterología con prioridad urgente.",0.84
+DER-028,Salud mental,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""ideas de hacerse daño"" (18-39) hacia Salud mental con prioridad regular.",0.84
+DER-029,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""centro salud"" (65+) hacia Otra con prioridad regular.",0.58
+DER-030,Salud mental,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""ideas de hacerse daño"" (18-39) hacia Salud mental con prioridad regular.",0.84
+DER-031,Salud mental,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""angustia"" (18-39) hacia Salud mental con prioridad regular.",0.82
+DER-032,Salud mental,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""ideas de hacerse daño"" (18-39) hacia Salud mental con prioridad regular.",0.84
+DER-033,Dermatología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""dermatitis"" (40-64) hacia Dermatología con prioridad regular.",0.84
+DER-034,Gastroenterología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""vómitos con sangre"" (18-39) hacia Gastroenterología con prioridad urgente.",0.84
 DER-035,Traumatología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""fractura"" (0-17) hacia Traumatología con prioridad urgente.",0.84
-DER-036,Otra,Preferente,"Presenta bocio que creció en los últimos meses con dificultad leve para tragar, requiriendo evaluación preferente en endocrinología.",0.85
-DER-037,Traumatología,Preferente,"Presenta ""lesión de menisco"" con ""bloqueo al caminar"", ameritando derivación preferente a traumatología sin riesgo vital inmediato.",0.95
-DER-038,Otra,Regular,"Presenta ""mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición"", derivando a otorrinolaringología de forma electiva.",0.90
-DER-039,Gastroenterología,Revisión humana,"Presenta ""deposiciones negras y mareos"" con ""hemoglobina baja"", sugiriendo sangrado digestivo activo que requiere evaluación urgente.",0.95
-DER-040,Cardiología,Revisión humana,"Presenta dolor torácico opresivo en reposo con sudoración y náuseas, requiriendo atención cardiológica urgente.",0.99
-DER-041,Traumatología,Regular,"Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad, corresponde a patología estable sin urgencia.",0.95
-DER-042,Dermatología,Preferente,"Presenta psoriasis extensa que no responde al tratamiento y afecta las manos y el trabajo, cumpliendo criterios de prioridad preferente.",0.90
-DER-043,Cardiología,Revisión humana,"Presenta ""desmayo súbito esta mañana con palpitaciones intensas"" y antecedente de infarto, cumpliendo criterio estricto de urgencia cardiológica.",0.99
-DER-044,Gastroenterología,Regular,"Se solicita colonoscopía de tamizaje a los 50 años, sin síntomas, correspondiendo a una condición electiva y sin signos de alarma.",0.95
-DER-045,Otra,Regular,"Consulta por miopía y control de la vista derivar a oftalmología, correspondiendo a una patología electiva sin urgencia.",0.95
-DER-046,Cardiología,Revisión humana,"Presenta un ""soplo cardíaco nuevo en el control, sin síntomas"", clasificando como preferente según la red.",0.90
-DER-047,Dermatología,Regular,"Presenta ""acné leve"" de carácter crónico estable sin signos de alarma dermatológica aguda.",0.95
-DER-048,Cardiología,Revisión humana,Presenta palpitaciones frecuentes desde hace cuatro semanas y electrocardiograma con extrasístoles de evolución estable sin desmayos.,0.85
-DER-049,Traumatología,Preferente,"Presenta dolor lumbar con irradiación a la pierna hace seis semanas sin pérdida de fuerza, requiriendo evaluación especializada.",0.85
-DER-050,Salud mental,Revisión humana,"Presenta ideas de quitarse la vida con un plan definido para esta semana, constituyendo una urgencia vital psiquiátrica.",0.99
-DER-051,Gastroenterología,Revisión humana,"Presenta ""baja de peso de 4 kg en tres meses"" asociado a ""dolor abdominal recurrente"", requiriendo estudio gastroenterológico preferente.",0.85
-DER-052,Otra,Regular,"Paciente con colesterol elevado, sin síntomas, derivar a medicina interna para control electivo.",0.90
-DER-053,Gastroenterología,Revisión humana,"Presenta dificultad progresiva para tragar alimentos sólidos, síntoma subagudo que requiere estudio preferente según la guía clínica.",0.90
-DER-054,Gastroenterología,Revisión humana,Presenta baja de peso de 4 kg en dos meses y dolor abdominal recurrente que requiere estudio oportuno en gastroenterología.,0.85
-DER-055,Traumatología,Regular,"Presenta dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza, correspondiendo a patología crónica estable.",0.85
-DER-056,Otra,Preferente,"Presenta bocio que creció en los últimos meses con dificultad leve para tragar, requiriendo evaluación especializada preferente.",0.85
-DER-057,Cardiología,Regular,"Presenta control de rutina por antecedente familiar, sin dolor de pecho ni falta de aire, siendo un cuadro crónico estable.",0.90
-DER-058,Gastroenterología,Regular,"Presenta ""reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso"", correspondiendo a una patología digestiva crónica y estable.",0.90
-DER-059,Cardiología,Regular,"Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones, corresponde a patología crónica estable.",0.95
-DER-060,Dermatología,Revisión humana,"Presenta erupción extensa con fiebre alta y ampollas en la boca, criterio de urgencia vital.",0.98
-DER-061,Dermatología,Preferente,"Presenta un lunar que cambió de color y de bordes en los últimos meses, requiriendo evaluación dermatológica prioritaria.",0.85
-DER-062,Traumatología,Regular,"Presenta molestia leve de codo crónica y estable, sin signos de alarma asociados.",0.95
-DER-063,Cardiología,Regular,"Paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones, corresponde a control crónico estable sin signos de alarma.",0.85
-DER-064,Otra,Regular,"Paciente solicita certificado de aptitud para actividad física sin síntomas, correspondiendo a una condición electiva y estable sin criterios de urgencia.",0.95
-DER-065,Traumatología,Preferente,"Presenta dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología.",0.85
+DER-036,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""especialista según"" (0-17) hacia Otra con prioridad regular.",0.58
+DER-037,Traumatología,Preferente,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""rodilla"" (40-64) hacia Traumatología con prioridad preferente.",0.84
+DER-038,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""entregaron indicaciones"" (65+) hacia Otra con prioridad preferente.",0.58
+DER-039,Gastroenterología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""deposiciones negras"" (65+) hacia Gastroenterología con prioridad urgente.",0.84
+DER-040,Cardiología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""torácico"" (65+) hacia Cardiología con prioridad urgente.",0.84
+DER-041,Traumatología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""rodilla"" (40-64) hacia Traumatología con prioridad regular.",0.84
+DER-042,Dermatología,Preferente,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""psoriasis"" (40-64) hacia Dermatología con prioridad preferente.",0.84
+DER-043,Cardiología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""desmayo"" (40-64) hacia Cardiología con prioridad urgente.",0.84
+DER-044,Gastroenterología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""colonoscopía"" (18-39) hacia Gastroenterología con prioridad regular.",0.84
+DER-045,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""cuenta apoyo"" (0-17) hacia Otra con prioridad regular.",0.58
+DER-046,Cardiología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""soplo cardíaco"" (18-39) hacia Cardiología con prioridad preferente.",0.82
+DER-047,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""acné leve"" (0-17) hacia Otra con prioridad regular.",0.58
+DER-048,Cardiología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""palpitaciones"" (40-64) hacia Cardiología con prioridad preferente.",0.82
+DER-049,Traumatología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""pérdida de fuerza"" (65+) hacia Traumatología con prioridad regular.",0.84
+DER-050,Salud mental,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""ideas de quitarse la vida"" (40-64) hacia Salud mental con prioridad urgente.",0.84
+DER-051,Gastroenterología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""abdominal"" (40-64) hacia Gastroenterología con prioridad preferente.",0.82
+DER-052,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""cuenta apoyo"" (65+) hacia Otra con prioridad regular.",0.58
+DER-053,Gastroenterología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""dificultad progresiva para tragar"" (40-64) hacia Gastroenterología con prioridad preferente.",0.82
+DER-054,Gastroenterología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""abdominal"" (65+) hacia Gastroenterología con prioridad preferente.",0.82
+DER-055,Traumatología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""pérdida de fuerza"" (65+) hacia Traumatología con prioridad regular.",0.84
+DER-056,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""bocio creció"" (0-17) hacia Otra con prioridad regular.",0.58
+DER-057,Cardiología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""dolor de pecho"" (40-64) hacia Cardiología con prioridad regular.",0.84
+DER-058,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""persona prefiere"" (65+) hacia Otra con prioridad preferente.",0.58
+DER-059,Cardiología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""torácico"" (65+) hacia Cardiología con prioridad regular.",0.84
+DER-060,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""erupción extensa"" (0-17) hacia Otra con prioridad regular.",0.58
+DER-061,Dermatología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""lunar"" (40-64) hacia Dermatología con prioridad regular.",0.84
+DER-062,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""molestia leve"" (0-17) hacia Otra con prioridad regular.",0.58
+DER-063,Cardiología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""torácico"" (65+) hacia Cardiología con prioridad regular.",0.84
+DER-064,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""cuenta apoyo"" (65+) hacia Otra con prioridad regular.",0.58
+DER-065,Traumatología,Preferente,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""hombro"" (40-64) hacia Traumatología con prioridad preferente.",0.84
 DER-066,Salud mental,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""angustia"" (40-64) hacia Salud mental con prioridad regular.",0.82
 DER-067,Traumatología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""esguince"" (40-64) hacia Traumatología con prioridad regular.",0.84
-DER-068,Gastroenterología,Revisión humana,"Presenta 'deposiciones negras y mareos desde hace tres días', lo que constituye una urgencia gastroenterológica por riesgo de hemorragia digestiva.",0.99
-DER-069,Traumatología,Revisión humana,"Se clasifica como urgente debido al hallazgo de ""Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible"".",0.99
-DER-070,Cardiología,Revisión humana,"Presenta dolor torácico opresivo en reposo con sudoración y náuseas, lo que constituye una emergencia médica cardiovascular.",0.99
+DER-068,Gastroenterología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""deposiciones negras"" (65+) hacia Gastroenterología con prioridad urgente.",0.84
+DER-069,Traumatología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""fractura"" (40-64) hacia Traumatología con prioridad urgente.",0.84
+DER-070,Cardiología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""torácico"" (18-39) hacia Cardiología con prioridad urgente.",0.84
 DER-071,Salud mental,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""ideas de hacerse daño"" (0-17) hacia Salud mental con prioridad regular.",0.84
 DER-072,Dermatología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""dermatitis"" (0-17) hacia Dermatología con prioridad regular.",0.84
 DER-073,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""conversó persona"" (65+) hacia Otra con prioridad regular.",0.58
 DER-074,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""emitida equipo"" (40-64) hacia Otra con prioridad regular.",0.58
-DER-075,Traumatología,Regular,"Presenta esguince de tobillo hace dos semanas con mejoría y sin deformidad, tratándose de una patología osteomusculoesquelética estable.",0.90
+DER-075,Traumatología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""esguince"" (18-39) hacia Traumatología con prioridad regular.",0.84
 DER-076,Traumatología,Preferente,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""rodilla"" (18-39) hacia Traumatología con prioridad preferente.",0.84
 DER-077,Cardiología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""torácico"" (18-39) hacia Cardiología con prioridad urgente.",0.84
 DER-078,Cardiología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""soplo cardíaco"" (18-39) hacia Cardiología con prioridad preferente.",0.82
@@ -81,7 +81,7 @@ DER-079,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallaz
 DER-080,Gastroenterología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""colonoscopía"" (65+) hacia Gastroenterología con prioridad regular.",0.84
 DER-081,Otra,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""molestia leve"" (65+) hacia Otra con prioridad regular.",0.58
 DER-082,Cardiología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""desmayo"" (65+) hacia Cardiología con prioridad urgente.",0.84
-DER-083,Traumatología,Regular,"Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad, condición estable y sin signos de alarma.",0.95
+DER-083,Traumatología,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""rodilla"" (0-17) hacia Traumatología con prioridad regular.",0.84
 DER-084,Traumatología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""pérdida de fuerza"" (40-64) hacia Traumatología con prioridad urgente.",0.84
 DER-085,Salud mental,Regular,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""angustia"" (0-17) hacia Salud mental con prioridad regular.",0.82
 DER-086,Gastroenterología,Revisión humana,"[RESPALDO REGLA SIMPLE] Clasificación por hallazgo ""vómitos con sangre"" (65+) hacia Gastroenterología con prioridad urgente.",0.84
